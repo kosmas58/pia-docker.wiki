@@ -4,9 +4,8 @@
 Prerequisites
 -
 1. Get and install [Docker](https://store.docker.com/editions/community/docker-ce-desktop-windows) onto your machine. See [here](https://docs.docker.com/docker-for-windows/) for the installation of Docker.
-2. Download [pia-docker](https://github.com/kosmas58/pia-docker) by pressing `Clone or download` button and unzip it. ![clone and download](https://www.infragistics.com/community/cfs-filesystemfile.ashx/__key/CommunityServer.Blogs.Components.WeblogFiles/dhananjay_5F00_kumar.visualstudiogithib/0285.img3.png)
-3. Get and install [Git for Windows](https://git-scm.com/download/win).
-
+2. Get and install [Git for Windows](https://git-scm.com/download/win).
+3. Download [pia-docker](https://github.com/kosmas58/pia-docker) by pressing `Clone or download` button and unzip it. ![clone and download](https://www.infragistics.com/community/cfs-filesystemfile.ashx/__key/CommunityServer.Blogs.Components.WeblogFiles/dhananjay_5F00_kumar.visualstudiogithib/0285.img3.png)
 Run the full app through Docker-Compose for production
 -
 
